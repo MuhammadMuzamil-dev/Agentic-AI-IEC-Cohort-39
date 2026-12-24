@@ -1,0 +1,55 @@
+# ==========================================
+# 1. VIDEOS & RECORDINGS (Large Files)
+# ==========================================
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.mp3
+*.wav
+
+# ==========================================
+# 2. SECRETS & API KEYS (Most Important!)
+# ==========================================
+.env
+.env.local
+*.key
+*.pem
+secrets.json
+
+# ==========================================
+# 3. PYTHON & AGENTIC AI ENVIRONMENTS
+# ==========================================
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local Vector Databases / Memory files
+chroma_db/
+*.sqlite3
+*.db
+
+# ==========================================
+# 4. NODE.JS (Agar JS/TS Agents banayein)
+# ==========================================
+node_modules/
+
+# ==========================================
+# 5. PRIVATE / COURSE SPECIFIC FILES
+# ==========================================
+IEC Whatsapp Group & Website Link.txt
+WhatsApp Image*.jpeg
+# Agar course ki official PDFs push nahi karni to neeche wali line se '#' hata dein:
+Academic_Facilitator_Query_Templates (1).pdf
+
+# ==========================================
+# 6. SYSTEM & EDITOR FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

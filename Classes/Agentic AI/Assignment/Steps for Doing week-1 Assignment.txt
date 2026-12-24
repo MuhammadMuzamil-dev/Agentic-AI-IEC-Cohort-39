@@ -1,0 +1,42 @@
+Gitzhun repo Link: https://github.com/usama66019988-afk/job-agent
+
+step 1 go to github website and click sign up
+step 2 write your name email and password and verify your email
+step 3 after login click your profile and complete it simple
+step 4 now search job agent template given by sir
+step 5 click use this template and give any name like my first agent
+step 6 click create repository and your copy is ready
+step 7 now download github desktop or open vs code and clone your repository
+step 8 now you are ready to start your task
+
+
+________________________________________________________________________________________________________________________________________________________________________
+
+
+
+
+step 1 open your github account and search job agent template
+
+step 2 click use this template then create new repository with your name
+
+step 3 clone this new repository in your laptop with vs code
+
+step 4 go to openrouter website and make free account and copy your free key
+
+step 5 make one env file in project and paste your key inside it
+
+step 6 open profile file and write your real skills education and experience
+
+step 7 do not write phone email address or any personal info in profile file
+
+step 8 open terminal and install uv and run the agent with uv run
+
+step 9 take one real job post from linkedin and paste its requirements in test
+
+step 10 compare agent answer with real job post and write what it missed
+
+step 11 fix your profile file and run agent again till answer becomes better
+
+step 12 push all changes to github and copy your repository link
+
+step 13 go to google classroom and submit your repository link before deadline

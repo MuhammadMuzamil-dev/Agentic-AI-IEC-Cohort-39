@@ -40,3 +40,33 @@ step 11 fix your profile file and run agent again till answer becomes better
 step 12 push all changes to github and copy your repository link
 
 step 13 go to google classroom and submit your repository link before deadline
+
+
+
+
+___________________________________________________________________________________________________________________________________________________________________________
+
+
+
+Run the job-hunting agent from Session 1 with your own profile, then check its work.
+
+𝗦𝘁𝗲𝗽𝘀
+
+1. Open the job-agent repository (link below) and click "Use this template", then "Create a new repository". Make it Public.
+2. Install git and uv. The links are in the README.
+3. Clone your repository, copy .env.example to .env and add your free OpenRouter key.
+4. Put your own skills in profile.md. Do not include your phone number, email or address, because the repository is public.
+5. Run: uv sync, then: uv run agent.py
+6. Open the real job post it chose. Compare it with the letter.
+7. Commit and push your change.
+
+𝗦𝘂𝗯𝗺𝗶𝘁
+
+• The link to your repository
+• 3 to 5 sentences: which job did it choose, and what did it get wrong or miss?
+
+𝗜𝗺𝗽𝗼𝗿𝘁𝗮𝗻𝘁
+
+• Never upload your .env file or share your API key.
+• The free key has a daily limit, so do not run the agent again and again.
+• Stuck? Ask your AI tool first and paste the exact error. Then email Tanzeel with the Technical Query template, early, not on the last day.

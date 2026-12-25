@@ -52,7 +52,7 @@ Run the job-hunting agent from Session 1 with your own profile, then check its w
 
 𝗦𝘁𝗲𝗽𝘀
 
-1. Open the job-agent repository (link below) and click "Use this template", then "Create a new repository". Make it Public.
+1. Open the job-agent repository (https://github.com/usama66019988-afk/job-agent) and click "Use this template", then "Create a new repository". Make it Public.
 2. Install git and uv. The links are in the README.
 3. Clone your repository, copy .env.example to .env and add your free OpenRouter key.
 4. Put your own skills in profile.md. Do not include your phone number, email or address, because the repository is public.
